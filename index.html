@@ -23,6 +23,11 @@
     <section id="about"><div class="wrap about"><div><div class="section-label">02 / About</div><h2 class="section-title">ゲームづくりを学んでいます。</h2></div><div class="about-copy">末廣明幸のポートフォリオをご覧いただき、ありがとうございます。北海道情報専門学校で学びながら、ゲームプログラミングの知識と技術を身につけています。<div class="profile" id="profile"><div class="row"><dt>名前</dt><dd>末廣 明幸</dd></div><div class="row"><dt>学校</dt><dd>北海道情報専門学校</dd></div><div class="row"><dt>目指す職種</dt><dd><span>ゲームプログラマー</span></dd></div></div></div></div></section>
   </main>
   <footer class="wrap"><span>© <span id="year">2026</span> AKIYUKI SUEHIRO</span><span>GAME PROGRAMMER PORTFOLIO</span></footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const golparkCard=document.querySelector('.cards .card');
+    golparkCard.href='work.html?id=golpark';
+    golparkCard.innerHTML='<div class="thumb golpark-thumb"><span class="glyph">ゴルパーク</span><span class="card-ball" aria-hidden="true">●</span></div><div class="work-meta"><div class="work-type">GAME / TGS 2026</div><h3 class="work-title">ゴルパーク</h3><div class="work-description">矢印でボールの軌道を導き、君だけのルートでカップインを目指すパズルアクション。</div><div class="work-foot"><span>VIEW PROJECT</span><b>↗</b></div></div>';
+  </script>
 </body>
 </html>

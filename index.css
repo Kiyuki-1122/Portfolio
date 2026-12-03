@@ -6,3 +6,9 @@
     .about{padding:82px 0 95px;display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}.about-copy{max-width:600px;color:#587589;font-size:14px;line-height:2.1}.profile{margin-top:26px;border-top:1px solid var(--line)}.row{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:15px 0;border-bottom:1px solid var(--line);font-size:12px}.row dt{color:var(--muted)}.row dd{margin:0}.row dd span{color:var(--lime)}footer{padding:24px 0;display:flex;justify-content:space-between;color:var(--muted);font-size:9px;letter-spacing:.16em}
     @media(max-width:760px){.wrap{width:calc(100% - 38px)}header{height:68px}nav{gap:15px;font-size:9px}.hero{grid-template-columns:1fr;gap:34px;padding:64px 0 70px;min-height:auto}h1{font-size:clamp(48px,13vw,70px)}.visual{height:290px}.scroll{display:none}.works{padding:65px 0 72px}.cards{grid-template-columns:1fr}.thumb{height:210px}.section-head{align-items:start;gap:20px;flex-direction:column}.section-title{font-size:26px}.about{padding:66px 0 74px;grid-template-columns:1fr;gap:26px}.row{grid-template-columns:92px 1fr}footer{gap:14px;flex-wrap:wrap}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+.golpark-thumb{background:radial-gradient(ellipse at 50% 72%,#e3e9ad,#fffdf6 68%)}
+.golpark-thumb:before{background:linear-gradient(rgba(38,35,30,.18) 2px,transparent 2px),linear-gradient(90deg,rgba(38,35,30,.18) 2px,transparent 2px);background-size:30px 30px;transform:perspective(180px) rotateX(24deg) scale(1.5)}
+.golpark-thumb .glyph{font-size:clamp(25px,3vw,38px);font-weight:900;color:#78a83b;-webkit-text-stroke:1px #fff;text-shadow:2px 3px 0 #241f1b,4px 5px 0 #fff}
+.golpark-thumb .card-ball{position:absolute;z-index:2;right:24%;top:26%;width:25px;height:25px;border:3px solid #211f1b;border-radius:50%;background:#fff;color:transparent;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+

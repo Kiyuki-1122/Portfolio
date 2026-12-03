@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">ゴルパーク</title><desc id="desc">コミックのコマ割りとゴルフコースを組み合わせたゲームタイトル画面のイメージ</desc>
+<rect width="1600" height="900" fill="#fffdf6"/>
+<g fill="none" stroke="#171512" stroke-width="9">
+<path d="M18 18h450l52 294H18zM485 18h500l52 294H520zM1008 18h574v294h-520zM18 338h420l45 540H18zM470 338h1112v540H520z"/>
+<path d="M64 83h345m-345 15h345M1080 728h430m-430 15h430"/>
+<path d="M590 105l205 40-34 130-205-40zM850 70l100 22-40 180-100-20zM1165 82l240 50-20 130-240-50z"/>
+</g>
+<g fill="#91b347" opacity=".68"><path d="M620 142l138 27-15 57-138-27zM889 98l45 10-32 135-45-10zM1190 121l160 34-11 61-160-34z"/></g>
+<g fill="#111"><circle cx="686" cy="206" r="17"/><circle cx="1280" cy="196" r="17"/></g>
+<path d="M230 615C450 520 500 330 820 410s320 175 570 55" fill="none" stroke="#dce58a" stroke-width="48" stroke-linecap="round"/>
+<path d="M230 615C450 520 500 330 820 410s320 175 570 55" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+<g transform="rotate(-5 810 500)">
+<text x="800" y="565" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="205" fill="#75a936" stroke="#171512" stroke-width="28" stroke-linejoin="round" paint-order="stroke">ゴルパーク</text>
+<text x="800" y="565" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="205" fill="#75a936" stroke="#fff" stroke-width="14" stroke-linejoin="round" paint-order="stroke">ゴルパーク</text>
+<text x="800" y="565" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="205" fill="#75a936">ゴルパーク</text>
+</g>
+<circle cx="1030" cy="395" r="52" fill="#fff" stroke="#171512" stroke-width="10"/><circle cx="1030" cy="395" r="8" fill="#111"/><circle cx="1006" cy="380" r="6" fill="#111"/><circle cx="1052" cy="380" r="6" fill="#111"/><circle cx="1008" cy="414" r="6" fill="#111"/><circle cx="1053" cy="414" r="6" fill="#111"/>
+<rect x="510" y="654" width="580" height="74" rx="8" fill="#fff" stroke="#171512" stroke-width="7"/><text x="800" y="704" text-anchor="middle" font-family="sans-serif" font-size="36" font-weight="700" fill="#76a83c">Press any Button</text>
+<g font-family="sans-serif" font-size="42" font-weight="900" fill="#171512"><text x="1170" y="360" transform="rotate(7 1170 360)">ナイスショット!</text><text x="1280" y="670">コンッ</text></g>
+</svg>

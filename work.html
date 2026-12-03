@@ -3,46 +3,61 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090d12">
-  <title>作品詳細 | 末廣明幸</title>
-    <link rel="stylesheet" href="common.css">
+  <meta name="theme-color" content="#f8f7ee">
+  <meta name="description" content="矢印でボールの軌道を導くパズルアクションゲーム「ゴルパーク」。TGS2026出展作品。">
+  <title>ゴルパーク | 作品紹介 | 末廣明幸</title>
+  <link rel="stylesheet" href="common.css">
   <link rel="stylesheet" href="work.css">
 </head>
-<body>
-  <header class="wrap"><a class="brand" href="index.html">AKIYUKI <span>SUEHIRO</span></a><a class="back" href="index.html#works">← BACK TO WORKS</a></header>
+<body class="golpark-page">
+  <header class="wrap"><a class="brand" href="index.html">AKIYUKI <span>SUEHIRO</span></a><a class="back" href="index.html#works">← 作品一覧へ</a></header>
   <main class="wrap">
-    <div class="eyebrow" id="category">GAME / PROJECT</div>
-    <h1 id="title">作品タイトル</h1>
-    <div class="sub" id="subtitle">制作作品の詳細</div>
-    <div class="cover"><span class="icon" id="icon">✦</span><span class="cover-note">PROJECT DETAIL　/　AKIYUKI SUEHIRO</span></div>
+    <div class="eyebrow">TGS 2026 / STUDENT TEAM GAME</div>
+    <h1>ゴルパーク</h1>
+    <div class="sub">矢印でルートを描いて、君だけのゴルフを。</div>
+    <figure class="cover">
+      <img src="assets/golpark-title.svg" alt="ゴルパークのタイトル画面をイメージしたコミック調ビジュアル">
+      <figcaption class="cover-note">GOLPARK · TGS 2026</figcaption>
+    </figure>
+
     <div class="layout">
-      <div>
-        <div class="label">Overview</div>
-        <p class="description" id="description"></p>
-        <div class="block"><h2>制作について</h2><p id="about"></p></div>
-        <div class="block"><h2>担当・工夫した点</h2><p id="role"></p></div>
+      <div class="main-copy">
+        <div class="label">Puzzle &amp; Action</div>
+        <p class="description">矢印を置いてボールの軌道をコントロールし、できるだけ少ない打数でカップインを目指そう。矢印の位置や向き、ボールの打ち方を工夫して、自分だけのゴールルートを見つけるパズルアクションゲームです。</p>
+        <div class="block">
+          <h2>遊びのポイント</h2>
+          <p>ボールが矢印に触れると、その向きに軌道が変化。ステージには、ボールを助けたり妨害したりするギミックが登場します。ギミックの性質を読み、矢印をどこに置くかを試行錯誤しながら、少ない打数でゴールを目指します。</p>
+        </div>
+        <div class="block">
+          <h2>開発で担当したこと</h2>
+          <p>5人チームで約3〜4か月かけて制作。メインプログラマーとして、プレイヤーの挙動、矢印の挙動、動く床の挙動、一部UIの実装を担当しました。</p>
+        </div>
+        <section class="readme-section" aria-labelledby="readme-title">
+          <div class="readme-heading"><div><div class="label">Project README</div><h2 id="readme-title">作品について</h2></div><a class="readme-download" href="golpark/README.md" download>README.md を保存 ↓</a></div>
+          <p>矢印を置いてボールを打ち、ギミックのあるステージを攻略する1人用パズルアクションです。ボールの軌道を観察し、矢印の位置と向きを調整して、より少ない打数でカップインを目指します。</p>
+          <div class="readme-details">
+            <div><span>ジャンル</span><strong>パズルアクション</strong></div>
+            <div><span>プラットフォーム</span><strong>PC（コントローラー）</strong></div>
+            <div><span>プレイ人数</span><strong>1人</strong></div>
+            <div><span>対象</span><strong>パズルゲームが好きな学生</strong></div>
+          </div>
+        </section>
       </div>
       <aside>
         <div class="specs"><h2>PROJECT DATA</h2>
-          <dl class="spec"><dt>ジャンル</dt><dd id="genre"></dd></dl>
-          <dl class="spec"><dt>制作期間</dt><dd id="period"></dd></dl>
-          <dl class="spec"><dt>使用技術</dt><dd id="tools"></dd></dl>
-          <dl class="spec"><dt>制作人数</dt><dd id="team"></dd></dl>
+          <dl class="spec"><dt>出展</dt><dd><a href="https://www.hcs.ac.jp/special/tgs/tgs2026/" target="_blank" rel="noopener noreferrer">TGS2026 学校代表作品 ↗</a></dd></dl>
+          <dl class="spec"><dt>ジャンル</dt><dd>パズルアクション</dd></dl>
+          <dl class="spec"><dt>開発期間</dt><dd>約3〜4か月</dd></dl>
+          <dl class="spec"><dt>チーム</dt><dd>5人</dd></dl>
+          <dl class="spec"><dt>担当</dt><dd>メインプログラム<br>プレイヤー・矢印・動く床・一部UI</dd></dl>
+          <dl class="spec"><dt>使用ツール</dt><dd>Unity 6 / Visual Studio<br>GitHub / Adobe Illustrator</dd></dl>
         </div>
-        <div class="notice">このページは作品詳細のひな形です。作品名や説明、制作情報を実際の内容に書き換えてご利用ください。</div>
+        <a class="github-link" href="https://github.com/hamaei0403/Bowget__TGS" target="_blank" rel="noopener noreferrer">GitHub リポジトリ <span>↗</span><small>アクセスには権限が必要です</small></a>
       </aside>
     </div>
   </main>
-  <footer class="wrap"><span>© <span id="year">2026</span> AKIYUKI SUEHIRO</span><a href="index.html#works">作品一覧へ戻る ↑</a></footer>
-  <script>
-    const projects={
-      1:{title:'作品タイトル 01',subtitle:'ジャンル・ひとこと紹介を入力',icon:'✦',description:'この作品の概要を入力してください。どんなゲームなのか、どのような体験を目指して制作したのかを紹介します。',about:'制作のきっかけや、企画から完成までの流れを記入します。',role:'自分が担当した機能や、実装で工夫した点、技術的に挑戦したことを記入します。',genre:'ジャンルを入力',period:'制作期間を入力',tools:'使用した言語・ツールを入力',team:'人数・担当範囲を入力'},
-      2:{title:'作品タイトル 02',subtitle:'ジャンル・ひとこと紹介を入力',icon:'◈',description:'この作品の概要を入力してください。プレイヤーにどんな遊びを届けたいか、作品の特徴をまとめます。',about:'制作の背景や、チームでの進め方などを記入します。',role:'担当箇所や、難しかったことと解決方法を記入します。',genre:'ジャンルを入力',period:'制作期間を入力',tools:'使用した言語・ツールを入力',team:'人数・担当範囲を入力'},
-      3:{title:'作品タイトル 03',subtitle:'ジャンル・ひとこと紹介を入力',icon:'⌘',description:'この作品の概要を入力してください。ゲームのルールや、こだわったポイントを紹介します。',about:'制作の目的や、完成までに取り組んだことを記入します。',role:'実装した機能や、今後改善したい点を記入します。',genre:'ジャンルを入力',period:'制作期間を入力',tools:'使用した言語・ツールを入力',team:'人数・担当範囲を入力'}
-    };
-    const project=projects[new URLSearchParams(location.search).get('id')]||projects[1];
-    for(const key of Object.keys(project)){const node=document.getElementById(key);if(node)node.textContent=project[key]}
-    document.getElementById('year').textContent=new Date().getFullYear();document.title=project.title+' | 末廣明幸';
-  </script>
+  <footer class="wrap"><span>© <span id="year">2026</span> AKIYUKI SUEHIRO</span><a href="index.html#works">作品一覧へ ↑</a></footer>
+  <script>document.getElementById(''year'').textContent=new Date().getFullYear();</script>
 </body>
 </html>
+
