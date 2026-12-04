@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "works": ["golpark"],
+  "defaultId": "golpark",
+  "aliases": {
+    "1": "golpark"
+  }
+}

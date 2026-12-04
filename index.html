@@ -3,31 +3,69 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090d12">
+  <meta name="theme-color" content="#f5fbff">
   <meta name="description" content="ゲームプログラマーを目指す末廣明幸のポートフォリオ。">
   <title>末廣明幸 | GAME PROGRAMMER PORTFOLIO</title>
-    <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="common.css">
   <link rel="stylesheet" href="index.css">
+  <script type="module" src="js/index.js"></script>
 </head>
 <body>
-  <header class="wrap"><a class="brand" href="#top">AKIYUKI <span>SUEHIRO</span></a><nav aria-label="メインナビゲーション"><a href="#works">WORKS</a><a href="#about">ABOUT</a><a href="#profile">PROFILE</a></nav></header>
-  <main id="top">
-    <div class="wrap hero"><div class="hero-copy"><div class="kicker">Game Programmer Portfolio</div><h1>末廣<br>明幸</h1><div class="hero-en">HOKKAIDO · JAPAN</div><p>ゲームプログラマーを目指して、<br>学びと制作に取り組んでいます。</p><a class="button" href="#works">制作作品を見る <b>↘</b></a></div><div class="visual" aria-label="ゲームのレーダーをイメージしたビジュアル"><div class="scan"></div><div class="crosshair"></div><div class="visual-caption"><strong>PLAYER 01</strong>　/　READY</div></div><div class="scroll">SCROLL TO EXPLORE ↓</div></div>
-    <section id="works"><div class="wrap works"><div class="section-head"><div><div class="section-label">01 / Selected Works</div><h2 class="section-title">制作作品</h2></div><div class="section-sub">作品カードから詳細を確認できます</div></div>
-      <div class="cards">
-        <a class="card" href="work.html?id=1"><div class="thumb"><span class="glyph">✦</span></div><div class="work-meta"><div class="work-type">GAME / 作品情報を編集中</div><h3 class="work-title">作品タイトル 01</h3><div class="work-description">ジャンルや作品の概要をここに記載します。</div><div class="work-foot"><span>VIEW PROJECT</span><b>↗</b></div></div></a>
-        <a class="card" href="work.html?id=2"><div class="thumb two"><span class="glyph">◈</span></div><div class="work-meta"><div class="work-type">GAME / 作品情報を編集中</div><h3 class="work-title">作品タイトル 02</h3><div class="work-description">担当したことや使用技術をここに記載します。</div><div class="work-foot"><span>VIEW PROJECT</span><b>↗</b></div></div></a>
-        <a class="card" href="work.html?id=3"><div class="thumb three"><span class="glyph">⌘</span></div><div class="work-meta"><div class="work-type">GAME / 作品情報を編集中</div><h3 class="work-title">作品タイトル 03</h3><div class="work-description">制作期間や工夫した点をここに記載します。</div><div class="work-foot"><span>VIEW PROJECT</span><b>↗</b></div></div></a>
+  <a class="skip-link" href="#top">本文へ移動</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="AKIYUKI SUEHIRO トップページ">AKIYUKI <span>SUEHIRO</span></a>
+    <nav class="site-nav" aria-label="メインナビゲーション">
+      <a href="#works">WORKS</a>
+      <a href="#about">ABOUT</a>
+      <a href="#profile">PROFILE</a>
+    </nav>
+  </header>
+  <main id="top" tabindex="-1">
+    <div class="wrap hero">
+      <div class="hero-copy">
+        <div class="kicker">Game Programmer Portfolio</div>
+        <h1>末廣<br>明幸</h1>
+        <div class="hero-en">HOKKAIDO · JAPAN</div>
+        <p>ゲームプログラマーを目指して、<br>学びと制作に取り組んでいます。</p>
+        <a class="button" href="#works">制作作品を見る <b aria-hidden="true">↘</b></a>
       </div>
-    </div></section>
-    <section id="about"><div class="wrap about"><div><div class="section-label">02 / About</div><h2 class="section-title">ゲームづくりを学んでいます。</h2></div><div class="about-copy">末廣明幸のポートフォリオをご覧いただき、ありがとうございます。北海道情報専門学校で学びながら、ゲームプログラミングの知識と技術を身につけています。<div class="profile" id="profile"><div class="row"><dt>名前</dt><dd>末廣 明幸</dd></div><div class="row"><dt>学校</dt><dd>北海道情報専門学校</dd></div><div class="row"><dt>目指す職種</dt><dd><span>ゲームプログラマー</span></dd></div></div></div></div></section>
+      <div class="visual" aria-hidden="true">
+        <div class="scan"></div>
+        <div class="crosshair"></div>
+        <div class="visual-caption"><strong>PLAYER 01</strong>　/　READY</div>
+      </div>
+    </div>
+    <section id="works">
+      <div class="wrap works">
+        <div class="section-head">
+          <p class="section-label">Selected Works</p>
+          <h2 class="section-title">制作作品</h2>
+        </div>
+        <p class="page-status" id="works-status" role="status"></p>
+        <noscript><p>作品一覧を見るにはJavaScriptを有効にしてください。</p></noscript>
+        <div class="cards" id="work-cards"></div>
+      </div>
+    </section>
+    <section id="about">
+      <div class="wrap about">
+        <div>
+          <p class="section-label">About</p>
+          <h2 class="section-title">ゲームづくりを学んでいます。</h2>
+        </div>
+        <div class="about-copy">
+          <p>末廣明幸のポートフォリオをご覧いただき、ありがとうございます。北海道情報専門学校で学びながら、ゲームプログラミングの知識と技術を身につけています。</p>
+          <dl class="profile" id="profile">
+            <div class="row"><dt>名前</dt><dd>末廣 明幸</dd></div>
+            <div class="row"><dt>学校</dt><dd>北海道情報専門学校</dd></div>
+            <div class="row"><dt>目指す職種</dt><dd><span>ゲームプログラマー</span></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="wrap"><span>© <span id="year">2026</span> AKIYUKI SUEHIRO</span><span>GAME PROGRAMMER PORTFOLIO</span></footer>
-  <script>
-    document.getElementById('year').textContent=new Date().getFullYear();
-    const golparkCard=document.querySelector('.cards .card');
-    golparkCard.href='work.html?id=golpark';
-    golparkCard.innerHTML='<div class="thumb golpark-thumb"><span class="glyph">ゴルパーク</span><span class="card-ball" aria-hidden="true">●</span></div><div class="work-meta"><div class="work-type">GAME / TGS 2026</div><h3 class="work-title">ゴルパーク</h3><div class="work-description">矢印でボールの軌道を導き、君だけのルートでカップインを目指すパズルアクション。</div><div class="work-foot"><span>VIEW PROJECT</span><b>↗</b></div></div>';
-  </script>
+  <footer class="site-footer wrap">
+    <span>© <span data-year>2026</span> AKIYUKI SUEHIRO</span>
+    <span>GAME PROGRAMMER PORTFOLIO</span>
+  </footer>
 </body>
 </html>

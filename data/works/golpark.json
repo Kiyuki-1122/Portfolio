@@ -1,0 +1,87 @@
+{
+  "$schema": "../schemas/work.schema.json",
+  "schemaVersion": 1,
+  "id": "golpark",
+  "publication": "public",
+  "title": "ゴルパーク",
+  "tagline": "矢印でルートを描いて、君だけのゴルフを。",
+  "category": "学生ゲーム作品",
+  "cover": {
+    "src": "assets/golpark-title.svg",
+    "alt": "コミックのコマにゴルフコースとボールを描いたゴルパークのタイトルビジュアル",
+    "caption": "タイトル画面をイメージしたビジュアル",
+    "width": 1600,
+    "height": 900
+  },
+  "info": {
+    "genre": "パズルアクション",
+    "platforms": ["PC（コントローラー）"],
+    "players": 1,
+    "audience": "パズルゲームが好きな学生",
+    "duration": "約3〜4か月",
+    "teamSize": 5,
+    "production": "チーム制作",
+    "engine": "Unity 6",
+    "technologies": ["Unity Input System"],
+    "tools": ["Visual Studio", "GitHub", "Adobe Illustrator"]
+  },
+  "card": {
+    "summary": "矢印でボールの軌道を導き、君だけのルートでカップインを目指すパズルアクション。"
+  },
+  "overview": {
+    "summary": "矢印を置いてボールの軌道を変え、できるだけ少ない打数でカップインを目指すパズルアクションゲームです。",
+    "concept": "漫画の世界を舞台に、ステージに自分で手を加えてゴールへのルートを作ります。",
+    "experience": "矢印を置く位置や向き、ボールの打ち方を組み合わせると、同じステージでもさまざまな攻略ルートを試せます。"
+  },
+  "gameSystem": {
+    "rules": "ボールが設置した矢印に触れると、矢印が示す方向に軌道が変わります。",
+    "cycle": [
+      "ステージを見て、ボールをカップへ運ぶルートを考える。",
+      "矢印を配置し、ボールが進む向きを指定する。",
+      "ボールを打ち、矢印やステージのギミックを利用してゴールを目指す。",
+      "実際の軌道を見て配置や打ち方を調整し、より少ない打数に挑戦する。"
+    ],
+    "features": ["ボールの進行を助けるギミックと、妨げるギミックがあり、活用するか避けるかを判断します。"],
+    "blocks": [
+      {
+        "type": "youtube",
+        "videoId": "gUh3ODPLJl0",
+        "title": "ゴルパークのTGS2026公式紹介PV",
+        "caption": "北海道情報専門学校のTGS2026出展作品紹介PV"
+      }
+    ]
+  },
+  "contribution": {
+    "role": "メインプログラマー",
+    "scope": ["プレイヤーの挙動", "矢印の挙動", "動く床の挙動", "一部UI"],
+    "design": "ゲームのメインロジックの設計と開発を担当しました。",
+    "team": "企画、ステージ制作、プログラム、UIなどをチーム内で分担しました。"
+  },
+  "technical": [
+    {
+      "title": "プレイヤーの挙動・操作入力",
+      "summary": "Unity Input Systemを使った入力処理の実装と、1人プレイ向けの操作調整を担当しました。"
+    },
+    {
+      "title": "矢印によるボールの軌道変更",
+      "summary": "プレイヤーが置いた矢印の挙動を担当しました。",
+      "requirements": ["ボールが設置済みの矢印に触れたとき、矢印が示す方向へ軌道を変える。"]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "東京ゲームショウ2026 学校代表作品として出展",
+      "featured": true,
+      "linkLabel": "北海道情報専門学校の出展作品紹介",
+      "href": "https://www.hcs.ac.jp/special/tgs/tgs2026/"
+    }
+  ],
+  "reflection": {
+    "knowledge": "ゲームロジックを設計・実装する中で、オブジェクト指向への理解を深めました。",
+    "skills": "機能を追加しやすく、処理を追いやすいコードを意識して設計する経験を積みました。"
+  },
+  "resources": [
+    { "type": "readme", "label": "作品のREADME.mdを保存" },
+    { "type": "private", "label": "GitHub 開発リポジトリ", "note": "閲覧にはアクセス権限が必要です。" }
+  ]
+}
