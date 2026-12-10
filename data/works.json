@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "works": ["golpark"],
+  "works": ["golpark", "henppoi", "badluckbuster"],
   "defaultId": "golpark",
   "aliases": {
     "1": "golpark"

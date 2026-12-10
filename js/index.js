@@ -3,6 +3,7 @@ import { loadCatalog, loadWork, workHref } from "./project-loader.js";
 import { featuredAchievement } from "./work-data.js";
 
 const cards = document.getElementById("work-cards");
+const jamCards = document.getElementById("jam-work-cards");
 const status = document.getElementById("works-status");
 
 function renderCard(work) {
@@ -18,7 +19,7 @@ function renderCard(work) {
 
   const info = work.info ?? {};
   const meta = element("div", "work-meta");
-  const title = element("h3", "work-title", work.title);
+  const title = element("h4", "work-title", work.title);
   title.id = `card-${work.id}-title`;
   const genre = text(info.genre) || text(work.category);
   const summary = text(work.card?.summary) || text(work.overview?.summary) || text(work.tagline);
@@ -59,7 +60,11 @@ async function renderWorks() {
     const catalog = await loadCatalog();
     const results = await Promise.allSettled(catalog.works.map(loadWork));
     const works = results.filter((result) => result.status === "fulfilled" && result.value);
-    cards.append(...works.map(({ value }) => renderCard(value)));
+    for (const { value: work } of works) {
+      const groupCards = work.card?.group === "jam" ? jamCards : cards;
+      groupCards.append(renderCard(work));
+      groupCards.parentElement.hidden = false;
+    }
     const failed = results.some((result) => result.status === "rejected");
     if (failed) {
       status.textContent = works.length ? "一部の作品を読み込めませんでした。" : "作品を読み込めませんでした。ページを再読み込みしてください。";

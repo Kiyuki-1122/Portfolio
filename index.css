@@ -88,6 +88,8 @@ main > section { border-top: 1px solid var(--line); scroll-margin-top: 24px; }
 .section-head { margin-bottom: 32px; }
 .section-title { margin: 10px 0 0; font-size: 30px; letter-spacing: .09em; }
 .works { padding: 88px 0 100px; }
+.work-group:not([hidden]) + .work-group { margin-top: 36px; }
+.work-group-title { margin: 0 0 16px; font-size: 1.125rem; }
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .card {
   min-width: 0;

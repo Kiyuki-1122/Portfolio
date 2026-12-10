@@ -6,7 +6,7 @@
 
 1. 半角小文字の英数字とハイフンでIDを決めます。`sample-game` の場合は `data/works/sample-game.json` を作ります。
 2. `id` をファイル名と合わせ、作品名と公開できる情報を入力します。既存作品は同じファイルを編集します。
-3. 公開する作品は `publication` を `public` にし、`data/works.json` の `works` にIDを追加します。この配列の順番がカードと前後の作品リンクの順番になります。旧URLを引き継ぐ場合は `aliases` に旧IDと正式IDを設定します。`defaultId` は `work.html` をIDなしで開いたときの作品です。
+3. 公開する作品は `publication` を `public` にし、`data/works.json` の `works` にIDを追加します。配列には主要作品、ゲームジャム作品の順で登録してください。この順番が各グループ内のカードと前後の作品リンクに反映されます。旧URLを引き継ぐ場合は `aliases` に旧IDと正式IDを設定します。`defaultId` は `work.html` をIDなしで開いたときの作品です。
 4. HTTPサーバーで一覧と `work.html?id=sample-game` を開き、カード・本文・素材を確認します。
 
 最小構成の例です。
@@ -29,7 +29,7 @@
 | --- | --- |
 | `title`, `tagline`, `category`, `cover` | 作品名、キャッチコピー、カテゴリー、メイン画像 |
 | `info` | ジャンル、プラットフォーム、制作期間・人数・形態、エンジン、言語、技術、ツール、開発状況など |
-| `card` | カード専用の短い紹介 `summary`、差し替え用画像 `thumbnail`。省略時は作品概要とメイン画像を使用 |
+| `card` | カードの掲載先 `group`、短い紹介 `summary`、差し替え用画像 `thumbnail`。`group` が `"jam"` の作品は「ゲームジャム作品」、未指定の作品は「主要作品」に表示。紹介と画像を省略すると作品概要とメイン画像を使用 |
 | `overview`, `gameSystem` | 作品概要、ゲーム体験、操作、ルール、ゲームの流れ、画像や動画 |
 | `contribution` | `role`、`scope`、設計・実装・チームへの貢献、`team` のチーム全体の分担 |
 | `technical`, `problems` | 技術紹介記事と課題・解決事例。それぞれ配列で複数登録 |

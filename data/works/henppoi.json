@@ -1,0 +1,28 @@
+{
+  "$schema": "../schemas/work.schema.json",
+  "schemaVersion": 1,
+  "id": "henppoi",
+  "publication": "public",
+  "title": "変っぽい",
+  "category": "ゲームジャム作品",
+  "card": { "group": "jam" },
+  "info": {
+    "genre": "2Dアクションゲーム",
+    "production": "SpporoGameCamp2026GameJam",
+    "platforms": ["デスクトップ"],
+    "additional": [{ "label": "テーマ", "value": "変" }]
+  },
+  "overview": {
+    "summary": "足を切り替えながら、さまざまな困難を乗り越えて進む2Dアクションゲーム。"
+  },
+  "contribution": {
+    "scope": ["プレイヤーの移動", "足の切り替え", "UI対応"]
+  },
+  "resources": [
+    {
+      "type": "link",
+      "label": "デスクトップ版をダウンロード（Google Drive）",
+      "href": "https://drive.google.com/file/d/1EehDdUcLSMOPVRy0Me9_fyXyCdSaCif3/view?usp=sharing"
+    }
+  ]
+}

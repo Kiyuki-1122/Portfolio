@@ -1,0 +1,28 @@
+{
+  "$schema": "../schemas/work.schema.json",
+  "schemaVersion": 1,
+  "id": "badluckbuster",
+  "publication": "public",
+  "title": "ふこうバスター",
+  "category": "ゲームジャム作品",
+  "card": { "group": "jam" },
+  "info": {
+    "genre": "カジュアルなベルトスクロールアクション",
+    "production": "AIGameJam",
+    "platforms": ["ブラウザ"],
+    "additional": [{ "label": "テーマ", "value": "あう" }]
+  },
+  "overview": {
+    "summary": "恋人に迫る不運を防ぐ、短時間プレイの守護アクション。"
+  },
+  "contribution": {
+    "scope": ["AIを活用したゲーム実装"]
+  },
+  "resources": [
+    {
+      "type": "link",
+      "label": "ブラウザで遊ぶ（unityroom）",
+      "href": "https://unityroom.com/games/badluckbuster"
+    }
+  ]
+}
