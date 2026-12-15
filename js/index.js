@@ -63,7 +63,6 @@ async function renderWorks() {
     for (const { value: work } of works) {
       const groupCards = work.card?.group === "jam" ? jamCards : cards;
       groupCards.append(renderCard(work));
-      groupCards.parentElement.hidden = false;
     }
     const failed = results.some((result) => result.status === "rejected");
     if (failed) {
