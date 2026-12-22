@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
-  "works": ["golpark", "henppoi", "badluckbuster"],
+  "works": [
+    "golpark",
+    "dig-return",
+    "henppoi",
+    "badluckbuster"
+  ],
   "defaultId": "golpark",
   "aliases": {
     "1": "golpark"

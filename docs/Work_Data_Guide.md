@@ -59,6 +59,8 @@
 
 ## 掲載項目と表示順を変更する
 
+- `sections.technicalAccordion: true` を指定すると、技術記事のタイトルと概要を常時表示し、詳細はクリックで展開できます。省略時は従来どおり本文を表示します。
+
 - `sections.order` へ先に表示したいセクションIDを順番に記載します。列挙しなかったセクションは既定順で続きます。
 - `sections.hidden` に指定したセクションや、表示できる内容のないセクションは、本文と目次の両方から省略されます。
 - 共通の既定順は `project-data`、`overview`、`game-system`、`contribution`、`technical-details`、`problem-solution`、`achievements`、`reflection`、`resources` です。

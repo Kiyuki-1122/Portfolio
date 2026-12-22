@@ -150,3 +150,25 @@ button.text-link { border: 0; padding: 0; background: transparent; font: inherit
 @media (max-width: 25rem) {
   .project-fact { grid-template-columns: 1fr; gap: 0; }
 }
+
+/* 詳細な技術解説を必要に応じて展開する。既存作品の通常表示は変更しない。 */
+.technical-details {
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+.technical-details > summary {
+  padding: 10px 14px;
+  min-height: 44px;
+  cursor: pointer;
+  color: var(--accent);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.technical-details[open] > summary { border-bottom: 1px solid var(--line); }
+.technical-detail-body {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  padding: clamp(12px, 2vw, 18px);
+}

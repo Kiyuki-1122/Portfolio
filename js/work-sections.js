@@ -82,21 +82,34 @@ function renderProblems(problems, level = "h3") {
   });
 }
 
-function renderTechnical({ technical }) {
+function renderTechnical({ technical, sections }) {
   return items(technical).flatMap((entry) => {
     if (!text(entry?.title)) return [];
     const content = [
       ...labeledFields(entry, [
-        ["summary"], ["purpose", "実装目的"], ["requirements", "要求仕様"], ["technologies", "採用技術"],
+        ["purpose", "実装目的"], ["requirements", "要求仕様"], ["technologies", "採用技術"],
         ["design", "設計方針"], ["architecture", "システム構成"], ["flow", "処理フロー", true],
         ["decisions", "実装上の工夫"], ["result", "実装結果"],
       ], "h4"),
       ...renderBlocks(entry.blocks),
       ...renderProblems(entry.problems, "h4"),
     ];
-    if (!content.length) return [];
+    const summary = labeledFields(entry, [["summary"]], "h4");
+    if (!summary.length && !content.length) return [];
     const article = element("article", "work-article");
-    article.append(element("h3", "", entry.title), ...content);
+    article.append(element("h3", "", entry.title));
+    article.append(...summary);
+    if (sections?.technicalAccordion === true && content.length) {
+      const details = element("details", "technical-details");
+      const toggle = element("summary", "", "詳細な技術解説");
+      toggle.setAttribute("aria-label", `${entry.title}：詳細な技術解説`);
+      const body = element("div", "technical-detail-body");
+      body.append(...content);
+      details.append(toggle, body);
+      article.append(details);
+    } else {
+      article.append(...content);
+    }
     return [article];
   });
 }
