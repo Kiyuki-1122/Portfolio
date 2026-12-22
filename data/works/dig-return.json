@@ -7,11 +7,11 @@
   "tagline": "掘るだけでは終わらない。帰還までが採掘だ。",
   "category": "個人制作ゲーム作品",
   "cover": {
-    "src": "assets/works/dig-return/mining-concept.svg",
-    "alt": "地表への帰還ルートを考えながら採掘するゲーム性の概念図",
-    "caption": "採掘と帰還経路の概念図（実際のゲーム画面ではありません）",
-    "width": 1600,
-    "height": 900
+    "src": "assets/works/dig-return/title.webp",
+    "alt": "DIG & RETURNのタイトル画面。青空と山を背景にタイトルロゴとメニューが表示されている",
+    "caption": "タイトル画面（開発中の実機画面）",
+    "width": 1920,
+    "height": 1080
   },
   "info": {
     "genre": "2D探索・採掘アクション",
@@ -73,6 +73,14 @@
       "鉱脈生成やピクセル単位の自由採掘を開発予定としています。"
     ],
     "blocks": [
+      {
+        "type": "image",
+        "src": "assets/works/dig-return/gameplay.webp",
+        "alt": "地下の採掘済み通路に立つプレイヤーと、ドリル耐久値および補助アイテムのHUD",
+        "caption": "地下探索画面：Tilemapの地形と採掘済みの通路、ドリルの残り耐久値を表示",
+        "width": 1920,
+        "height": 1080
+      },
       {
         "type": "diagram",
         "src": "assets/works/dig-return/game-loop.svg",
@@ -227,7 +235,25 @@
         "ISupportItemPreview：確定前の予測表示。",
         "SupportItemController：選択・共通使用管理。"
       ],
-      "result": "アイテム使用の予約・確定・取消によって、使用失敗時の消費を防ぐ仕組みも実装されています。自身で処理の理解とPlay Mode・ビルドでの確認を行いました。"
+      "result": "アイテム使用の予約・確定・取消によって、使用失敗時の消費を防ぐ仕組みも実装されています。自身で処理の理解とPlay Mode・ビルドでの確認を行いました。",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/works/dig-return/ladder-preview.webp",
+          "alt": "鉱石の近くで緑色のはしごの設置予測が表示されている地下探索画面",
+          "caption": "設置前：緑色のプレビューで、はしごの配置位置を確認",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "image",
+          "src": "assets/works/dig-return/ladder-placement.webp",
+          "alt": "設置済みの茶色いはしごと次の緑色の設置予測。HUDには残り9個、使用済み1個と表示されている",
+          "caption": "設置後：はしごが配置され、所持数と使用数が更新。次の設置位置もプレビュー表示",
+          "width": 1920,
+          "height": 1080
+        }
+      ]
     }
   ],
   "problems": [
