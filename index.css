@@ -129,12 +129,19 @@ main > section { border-top: 1px solid var(--line); scroll-margin-top: 24px; }
 .card-arrow { font-size: 1rem; font-weight: 400; }
 
 .about { padding: 82px 0 95px; display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; }
-.about-copy { max-width: 600px; color: var(--muted); font-size: 14px; line-height: 2.1; }
-.about-copy p { margin: 0; }
+.about-intro, .skill-list p, .skill-tools { color: var(--muted); font-size: .875rem; line-height: 1.85; }
+.about-intro { margin: 18px 0 0; }
 .profile { margin: 26px 0 0; border-top: 1px solid var(--line); }
 .row { display: grid; grid-template-columns: 120px 1fr; gap: 20px; padding: 15px 0; border-bottom: 1px solid var(--line); font-size: 12px; }
+.row dt { color: var(--muted); }
 .row dd { margin: 0; }
 .row dd span { color: var(--accent); }
+.skills h3 { margin: 0; font-size: 1.125rem; }
+.skill-list { margin: 14px 0 0; padding: 0; list-style: none; }
+.skill-list li { padding: 14px 0; border-top: 1px solid var(--line); }
+.skill-list h4 { margin: 0 0 4px; font-size: .94rem; color: var(--accent); }
+.skill-list p { margin: 0; }
+.skill-tools { margin: 0; padding-top: 14px; border-top: 1px solid var(--line); }
 
 @media (max-width: 62rem) {
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
